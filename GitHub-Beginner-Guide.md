@@ -25,5 +25,5 @@ Here’s a basic checklist for getting set up:
 
 * Use GitHub Desktop to “clone” (download) the repository to your computer. This gives you a local folder where you can edit files.
 
-## **Important GitHub Features and What They Mean
+## **Important GitHub Features and What They Mean**
 
