@@ -35,7 +35,7 @@ Here’s a basic checklist for getting set up:
 
 * **Fork:** A copy of someone else's repository that is made under your own GitHub account.
 
-* **Pull Request:** A request to merge changes from one branch into another. PRs facilitate code review and discussion before integration.
+* **Pull Request:** A request to merge changes from one branch into another. Pull requests facilitate code review and discussion before integration.
 
 * **Issue:** A way to track tasks, enhancements, or bugs related to your project.
 
