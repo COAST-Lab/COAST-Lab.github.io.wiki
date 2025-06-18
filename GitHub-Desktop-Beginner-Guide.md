@@ -31,7 +31,7 @@ GitHub Desktop is a user-friendly application that allows you to interact with G
    > * Add a summary message describing what you changed
    > * Click "Commit to main" (or the branch you're on)
 
-   *  Tip: You can uncheck files you don’t want to include in the commit.
+   *  **Tip:** You can uncheck files you don’t want to include in the commit.
 
 5. **Push Your Changes to GitHub**
    > * After committing, click “Push origin” (top bar)
@@ -68,7 +68,27 @@ GitHub Desktop acts as a bridge between your local computer and your online GitH
 
      > * **Tip:** Make sure you save your files in VS Code (or your editor) before committing in GitHub Desktop.
 
-5. **Commiting Too Many Files at Once**
+5. **Committing Too Many Files at Once**
      > * **Why it's a problem:** It’s hard to tell what each change was for, and you risk breaking multiple things at once.
 
      > * **Tip:** Commit related changes in small, manageable chunks.
+
+6. **Ignoring Merge Conflicts**
+     > * **Why it's a problem:** Skipping or rushing through conflicts can cause broken code or lost work.
+
+     > * **Tip:** Take time to read and resolve conflicts carefully. GitHub Desktop will highlight the files that need fixing.
+
+7. **Not checking What You're Committing**
+     > * **Why it's a problem:** You might accidentally include personal notes, test files, or wrong versions.
+
+     > * **Tip:** Review the list of changed files before hitting “Commit” and uncheck anything you don’t want to include.
+
+8. **Assuming GitHub Desktop Automatically Saves to GitHub.com**
+     > * **Why it's a problem:** Changes are only pushed to GitHub.com when you click **Push origin**.
+
+     > * **Tip:** Always push your commits when you’re done, especially before switching computers or asking for feedback.
+
+
+***
+
+## **Practice**
