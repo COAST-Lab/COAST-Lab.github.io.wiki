@@ -33,9 +33,9 @@ Stephen has a background in geology and geochemistry and is now studying CO2 and
 
 ### **Adam Lucas**
 
-_COAST Lab Volunteer, Marine Science M.S. Graduate_
+_Ph.D. student_
 
-Adam holds an M.S. in Marine Science from UNCW, with research in biogeochemistry of the Cape Fear River. He now volunteers in the lab, focusing on low-cost sensor development and preparing for Ph.D. work. [See project](https://github.com/COAST-Lab/Open-Water-Level/tree/main)
+Adam holds an M.S. in Marine Science from UNCW, with research in biogeochemistry of the Cape Fear River. He now volunteers in the lab, focusing on low-cost sensor development and is working on getting his Ph.D. here at UNCW in the Applied Coastal Ocean Sciences degree. [See project](https://github.com/COAST-Lab/Open-Water-Level/tree/main)
 
 ## **Undergraduate Students**
 
