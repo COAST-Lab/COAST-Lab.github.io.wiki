@@ -74,8 +74,17 @@ Here’s a basic checklist for getting set up:
 ***
 
 
-## **Common Mistakes**
+## **Common Mistakes and Tips**
 
+1. **Making Edits Directly on the Main Branch**
+     > * **Mistake:** Beginners often make changes directly to the `main` branch because sometimes they don't realize you are supposed to make a branch, and also because GitHub places you on the `main` branch automatically when you first create a repository.
+
+     > * **Tip:** Create a new branch for each feature or fix. This keeps your `main` branch stable and lets you test or review changes before merging.
+
+2. **Merging Pull Requests Without Reviewing**
+     > * **Mistake:** Users sometimes merge pull requests without reviewing what was changed or checking for errors.
+
+     > * **Tip:** Always review the "Files changed" tab and read any comments or suggestions. This helps avoid bugs and promotes good collaboration practices.
 
 ***
 
