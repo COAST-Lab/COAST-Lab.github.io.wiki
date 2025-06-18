@@ -12,7 +12,7 @@ Graduate students often help contribute to ongoing research. You can do this too
 ***
 
 
-## **How I Got Started**
+## **How I Got Started as an Undergrad Student**
 
 I first learned about the Directed Independent Study (DIS) program during a lab tour for my freshman biology class. It seemed like a great opportunity to begin getting involved in research and to start figuring out what direction I might want to take after graduation. At the time, I was taking introductory courses and hadn’t yet built close relationships with my professors, so I made it a goal for the fall of my sophomore year to change that. 
 
