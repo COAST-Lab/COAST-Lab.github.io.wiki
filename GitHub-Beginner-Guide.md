@@ -86,6 +86,16 @@ Here’s a basic checklist for getting set up:
 
      > * **Tip:** Always review the "Files changed" tab and read any comments or suggestions. This helps avoid bugs and promotes good collaboration practices.
 
+3. **Not Adding a README File**
+     > * **Mistake:** Many repositories don’t include a README, which can confuse other users (or your future self).
+
+     > * **Tip:** Add a README.md file to explain what the project does, how to use it, and who maintains it. This is the first thing visitors see when they open your repository.
+
+4. **Deleting a Repository Without Backing It Up**
+     > * **Mistake:** Deleting a repository without having another copy means all your files and history are lost.
+
+     > * **Tip:** Before deleting a repository, either download it as a ZIP file or make sure you have a local clone saved.
+
 ***
 
 
